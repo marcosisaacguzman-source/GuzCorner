@@ -1,0 +1,62 @@
+export default function GuzCorner() {
+  return (
+    <div className="min-h-screen bg-black text-white font-sans">
+      {/* Hero Section */}
+      <div className="relative flex items-center justify-center h-[70vh] bg-gradient-to-br from-black via-gray-900 to-black">
+        <div className="text-center px-6">
+          <h1 className="text-5xl md:text-7xl font-bold tracking-tight">
+            GUZ<span className="text-red-500">CORNER</span>
+          </h1>
+          <p className="mt-4 text-lg md:text-xl text-gray-300">
+            From the streets to the stadiums — football runs on passion.
+          </p>
+          <button className="mt-6 px-6 py-3 bg-red-600 hover:bg-red-700 rounded-2xl text-white font-semibold">
+            Shop Jerseys
+          </button>
+        </div>
+      </div>
+
+      {/* Categories */}
+      <div className="py-16 px-6 grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+        <div className="bg-gray-900 p-6 rounded-2xl hover:scale-105 transition">
+          <h2 className="text-2xl font-bold">South America Heat</h2>
+          <p className="text-gray-400 mt-2">Brazil, Argentina, Uruguay classics.</p>
+        </div>
+        <div className="bg-gray-900 p-6 rounded-2xl hover:scale-105 transition">
+          <h2 className="text-2xl font-bold">Europe Elite</h2>
+          <p className="text-gray-400 mt-2">Real, Barca, France, England kits.</p>
+        </div>
+        <div className="bg-gray-900 p-6 rounded-2xl hover:scale-105 transition">
+          <h2 className="text-2xl font-bold">World Cup 2026</h2>
+          <p className="text-gray-400 mt-2">All nations. One stage. One dream.</p>
+        </div>
+      </div>
+
+      {/* Featured Section */}
+      <div className="px-6 max-w-6xl mx-auto pb-20">
+        <h2 className="text-3xl font-bold mb-6">Featured Drops</h2>
+        <div className="grid md:grid-cols-3 gap-6">
+          {[
+            "Brazil Home Kit",
+            "Argentina Away Kit",
+            "France 2026 Concept"
+          ].map((item, i) => (
+            <div key={i} className="bg-gray-900 p-5 rounded-2xl">
+              <div className="h-40 bg-gray-800 rounded-xl mb-4" />
+              <h3 className="font-semibold text-lg">{item}</h3>
+              <p className="text-gray-400 text-sm">High quality fan edition jersey</p>
+              <button className="mt-3 w-full bg-white text-black py-2 rounded-xl font-bold">
+                Buy Now
+              </button>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* Footer */}
+      <div className="text-center py-10 border-t border-gray-800 text-gray-500">
+        © {new Date().getFullYear()} GuzCorner. All rights reserved.
+      </div>
+    </div>
+  );
+}
